@@ -1,12 +1,14 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Carbon-Twelve-C12/.github/main/profile/supernova-banner.jpg" alt="Supernova (SNV) — Post-Quantum Proof-of-Work" width="100%" />
+</p>
+
 # Carbon Twelve (C12)
 
-Building post-quantum decentralized infrastructure and next-generation digital asset rails.
+Building post-quantum decentralized infrastructure and sovereign digital asset rails.
 
 ---
 
-## Projects
-
-### [Supernova (`SNV`)](https://github.com/Carbon-Twelve-C12/supernova)
+## [Supernova (`SNV`)](https://github.com/Carbon-Twelve-C12/supernova)
 
 [![Supernova Stats](https://github-readme-stats.vercel.app/api/pin/?username=Carbon-Twelve-C12&repo=supernova&theme=dark)](https://github.com/Carbon-Twelve-C12/supernova)
 
@@ -21,16 +23,6 @@ A pure-Rust, fair-launch post-quantum Proof-of-Work Layer-1 blockchain built fro
 - **Reproducible, Signed Releases** — Cross-platform Linux (`x86_64` / `ARM64`) and macOS (`Intel` / `Apple Silicon`) binaries with `SHA256SUMS`, Sigstore `cosign` signatures, and CycloneDX SBOM.
 
 **[Website](https://supernovanetwork.xyz)** · **[Run a Node](https://supernovanetwork.xyz/testnet/deploy)** · **[Live Testnet Explorer](https://supernovanetwork.xyz/testnet/explorer)** · **[Download `v1.0.0-RC12`](https://github.com/Carbon-Twelve-C12/supernova/releases/tag/v1.0.0-RC12)** · **[Whitepaper](https://supernovanetwork.xyz/whitepaper)**
-
----
-
-### [Quantera](https://github.com/Carbon-Twelve-C12/quantera)
-
-[![Quantera Stats](https://github-readme-stats.vercel.app/api/pin/?username=Carbon-Twelve-C12&repo=quantera&theme=dark)](https://github.com/Carbon-Twelve-C12/quantera)
-
-**Status:** In Development
-
-A platform for tokenizing any financial product — architected for multi-asset support, deep liquidity, yield optimization, and cross-chain interoperability for institutional and individual investors.
 
 ---
 
