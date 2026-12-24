@@ -1,35 +1,42 @@
 # Carbon Twelve (C12)
 
-Building tomorrow's sustainable economy on decentralized rails.
+Building post-quantum decentralized infrastructure and next-generation digital asset rails.
 
-## 🚀 Our Projects
+---
 
-### Supernova
+## Projects
+
+### [Supernova (`SNV`)](https://github.com/Carbon-Twelve-C12/supernova)
 
 [![Supernova Stats](https://github-readme-stats.vercel.app/api/pin/?username=Carbon-Twelve-C12&repo=supernova&theme=dark)](https://github.com/Carbon-Twelve-C12/supernova)
 
-**Status:** 🟢 Testnet Ready (v1.0.0-RC4)
+**Status:** Live Public Testnet (`v1.0.0-RC12`) · **Mainnet Genesis:** Sunday, January 3, 2027 · 18:15 UTC
 
-A quantum-resistant proof-of-work blockchain built in Rust, featuring:
+A pure-Rust, fair-launch post-quantum Proof-of-Work Layer-1 blockchain built from block zero:
 
-- **Post-quantum cryptography** — ML-DSA (Dilithium), SPHINCS+, ML-KEM throughout
-- **Quantum-secure Lightning Network** — First implementation with quantum-resistant payment channels
-- **Environmental tracking** — Carbon-negative mining with renewable energy verification
-- **Production hardened** — 99/100 production readiness score
+- **Finalized NIST Post-Quantum Cryptography** — `SHA3-512` Proof-of-Work (`FIPS 202`), `ML-DSA-65` / `ML-DSA-87` default signatures (`FIPS 204`), `SLH-DSA-SHAKE-256s` hash-only cold vaults (`FIPS 205`), and hybrid `X25519 + ML-KEM-1024` (`FIPS 203`) peer handshakes over `libp2p`.
+- **Native `v3` Timelocked Recovery Vaults** — Deposit-relative consensus timelocks on hot `ML-DSA` spends paired with 0-delay offline `SLH-DSA-SHAKE-256s` emergency recovery sweeps.
+- **Strict Fair-Launch Monetary Policy** — `42,000,000 SNV` hard cap, `50 SNV` initial block subsidy halving every `420,000` blocks (`150s` block cadence), **0% premine, 0% team/VC allocation, and 0% protocol tax**.
+- **Voluntary Renewable Energy Provenance** — Optional, off-consensus renewable energy and REC attestation tracking without modifying L1 rewards or supply.
+- **Reproducible, Signed Releases** — Cross-platform Linux (`x86_64` / `ARM64`) and macOS (`Intel` / `Apple Silicon`) binaries with `SHA256SUMS`, Sigstore `cosign` signatures, and CycloneDX SBOM.
 
-**[Run a Node →](https://github.com/Carbon-Twelve-C12/supernova/blob/main/docs/RUNNING_A_NODE.md)**
+**[Website](https://supernovanetwork.xyz)** · **[Run a Node](https://supernovanetwork.xyz/testnet/deploy)** · **[Live Testnet Explorer](https://supernovanetwork.xyz/testnet/explorer)** · **[Download `v1.0.0-RC12`](https://github.com/Carbon-Twelve-C12/supernova/releases/tag/v1.0.0-RC12)** · **[Whitepaper](https://supernovanetwork.xyz/whitepaper)**
 
-### Quantera
+---
+
+### [Quantera](https://github.com/Carbon-Twelve-C12/quantera)
 
 [![Quantera Stats](https://github-readme-stats.vercel.app/api/pin/?username=Carbon-Twelve-C12&repo=quantera&theme=dark)](https://github.com/Carbon-Twelve-C12/quantera)
 
-**Status:** 🟡 In Development
+**Status:** In Development
 
-A platform for tokenizing any financial product. Architecturally designed for multi-asset support with superior liquidity solutions, yield optimization, and cross-chain interoperability. Quantera aims to become the leading tokenization platform globally, serving both institutional and individual investors.
+A platform for tokenizing any financial product — architected for multi-asset support, deep liquidity, yield optimization, and cross-chain interoperability for institutional and individual investors.
 
 ---
 
 ## Connect
 
-- **Website:** [C12.space](https://c12.space)
-- **Supernova Testnet:** Coming Soon
+- **Carbon Twelve:** [c12.space](https://c12.space)
+- **Supernova Website:** [supernovanetwork.xyz](https://supernovanetwork.xyz)
+- **Supernova Testnet Explorer:** [supernovanetwork.xyz/testnet/explorer](https://supernovanetwork.xyz/testnet/explorer)
+- **Discord:** [discord.gg/4pyVBSGuk](https://discord.gg/4pyVBSGuk)
