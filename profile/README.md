@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Carbon-Twelve-C12/.github/main/profile/supernova-banner.jpg" alt="Supernova (SNV) — Post-Quantum Proof-of-Work" width="100%" />
-</p>
-
 # Carbon Twelve (C12)
 
 Building post-quantum decentralized infrastructure and sovereign digital asset rails.
@@ -9,6 +5,10 @@ Building post-quantum decentralized infrastructure and sovereign digital asset r
 ---
 
 ## [Supernova (`SNV`)](https://github.com/Carbon-Twelve-C12/supernova)
+
+<p>
+  <img src="https://raw.githubusercontent.com/Carbon-Twelve-C12/.github/main/profile/supernova-banner.jpg" alt="Supernova (SNV) — Post-Quantum Proof-of-Work" width="480" />
+</p>
 
 [![Supernova Stats](https://github-readme-stats.vercel.app/api/pin/?username=Carbon-Twelve-C12&repo=supernova&theme=dark)](https://github.com/Carbon-Twelve-C12/supernova)
 
